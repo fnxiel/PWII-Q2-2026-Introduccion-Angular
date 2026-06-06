@@ -1,0 +1,8 @@
+<li class="cancion">
+    <a href="{{ cancion().enlace }}" target="_blank" >
+        <p>destacada: {{ destacada() ? 'Sí' : 'No' }} </p>
+        <h4>{{ cancion().titulo }}</h4>
+        <p>{{ cancion().descripcion }}</p>
+        <p><strong>Artista:</strong> {{ cancion().artista }}</p>
+    </a>
+</li>
