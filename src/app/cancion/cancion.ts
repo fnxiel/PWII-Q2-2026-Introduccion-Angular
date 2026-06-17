@@ -12,7 +12,8 @@ export class Cancion {
     titulo: 'No definido',
     descripcion: 'No definido',
     artista: 'No definido',
-    enlace: 'https://www.google.com'
+    enlace: 'https://www.google.com',
+    portada: 'https://picsum.photos/id/237/200/300'
   });
 
   destacada = input(false);

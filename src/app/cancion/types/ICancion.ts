@@ -3,4 +3,5 @@ export interface ICancion{
     descripcion: string
     artista: string
     enlace: string
+    portada: string
 }

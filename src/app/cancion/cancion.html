@@ -1,5 +1,6 @@
 <li class="cancion">
     <a href="{{ cancion().enlace }}" target="_blank" >
+        <img src="{{ cancion().portada }}" alt="Portada de {{ cancion().titulo }}" class="portada">
         <p>destacada: {{ destacada() ? 'Sí' : 'No' }} </p>
         <h4>{{ cancion().titulo }}</h4>
         <p>{{ cancion().descripcion }}</p>
