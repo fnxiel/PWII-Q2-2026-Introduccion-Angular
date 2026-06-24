@@ -49,15 +49,20 @@
       <h1>Hola!!, {{ title() }}</h1>
       <p>Congratulations! Your app is running. 🎉</p>
       <h2>{{ descripcion }}</h2>
-      
-      <h3>Galeria de canciones</h3>
+
       <ul>
-        @for (cancion of canciones; track $index) {
-          <app-cancion [cancion]="cancion" />
-        }
+        <li>
+          <a routerLink="/">Pokemons</a>
+        </li>
+        <li>
+          <a routerLink="/canciones">Canciones</a>
+        </li>
+        <li>
+          <a routerLink="/detalle">Detalles</a>
+        </li>
       </ul>
 
-      
+      <router-outlet />
       
     </div>
     <div class="divider" role="separator" aria-label="Divider"></div>
@@ -146,4 +151,4 @@
 <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
 
 
-<router-outlet />
+

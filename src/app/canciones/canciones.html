@@ -1,0 +1,6 @@
+<h3>Galeria de canciones</h3>
+      <ul>
+        @for (cancion of canciones; track $index) {
+          <app-cancion [cancion]="cancion" />
+        }
+      </ul>

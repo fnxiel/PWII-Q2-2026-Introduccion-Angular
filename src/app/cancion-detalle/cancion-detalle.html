@@ -1,0 +1,8 @@
+
+<div>
+    <h1>{{ cancion.titulo }}</h1>
+    <p>{{ cancion.descripcion }}</p>
+    <p>Artista: {{ cancion.artista }}</p>
+    <a href="{{ cancion.enlace }}" target="_blank">Escuchar canción</a>
+    <img [src]="cancion.portada" [alt]="cancion.titulo">
+</div>

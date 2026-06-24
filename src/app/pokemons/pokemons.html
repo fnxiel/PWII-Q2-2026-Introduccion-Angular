@@ -1,0 +1,14 @@
+@if (resultados()) {
+    <h1>Resultados de la búsqueda</h1>
+    <h2>Se encontraron {{ resultados()?.count }} resultados</h2>
+    <ul>
+        @for (pokemon of resultados()?.results; track $index) {
+            <a href="{{ pokemon.url }}" target="_blank"> 
+                <li>{{ pokemon.name }}</li>
+            </a>
+        }
+    </ul>
+}
+@else{
+    <h1>No se encontraron resultados</h1>
+}
